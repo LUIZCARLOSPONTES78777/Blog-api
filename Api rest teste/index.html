@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Testando Api Fake</title>
+   <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+   <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+   <style>
+      * {
+         margin: 0;
+         padding: 0;
+         border: 0;
+         box-sizing: border-box;
+      }
+
+      .container {
+         display: flex;
+         flex-direction: column;
+         width: 100%;
+         justify-content: center;
+         align-items: center;
+
+      }
+
+      .title {
+         font-size: 15px;
+         font-family: Arial, Helvetica, sans-serif;
+         font-weight: 400;
+         letter-spacing: 4px;
+         margin: 40px 0px;
+      }
+
+      .title-negrito {
+         font-weight: bold;
+      }
+
+      .container-blogs {
+         display: flex;
+         flex-direction: column;
+         width: 80%;
+         justify-content: center;
+         align-items: center;
+         padding: 5px 10px;
+      }
+
+      .btn-carregarblog {
+         color: green;
+         background-color: darkgray;
+         width: 150px;
+         height: 40px;
+         border-radius: 60px;
+      }
+
+      .btn-limparblogs {
+         color: red;
+         background-color: darkgray;
+         width: 150px;
+         height: 40px;
+         border-radius: 60px;
+         margin-left: 100px
+      }
+   </style>
+</head>
+
+<body>
+   <div class="container">
+      <main>
+         <div class="div-content">
+            <h1 class="title">Testando Blog Fake Api</h1>
+
+            <h3 class="title title-negrito"> Blogs disponíveis hoje:</h3>
+
+            <button class="btn-carregarblog"> Carregar blogs </button>
+            <button class="btn-limparblogs"> Limpar blogs </button>
+
+            <div class="container-blogs">
+
+            </div>
+         </div>
+      </main>
+   </div>
+
+</body>
+<script src=script.js defer></script>
+
+</html>
